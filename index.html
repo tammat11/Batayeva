@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saule A. Batayeva — Английский язык и программы в США · МУИТ</title>
+  <meta name="description" content="Сауле А. Батаева, преподаватель МУИТ (IITU). Языковые программы в США, академический и разговорный американский английский, подготовка к TOEFL и IELTS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skip">Перейти к содержанию</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="site-logo" href="#top">
+        <span class="logo-name">Saule A. Batayeva</span>
+        <span class="logo-meta" data-i18n="brand.meta">МУИТ · Алматы</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Основная навигация">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+        >
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true">
+            <line x1="3" y1="8" x2="21" y2="8"></line>
+            <line x1="3" y1="16" x2="21" y2="16"></line>
+          </svg>
+          <span data-i18n="nav.menu">Меню</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="#about" data-i18n="nav.about">О преподавателе</a></li>
+          <li><a href="#programs" data-i18n="nav.programs">Программы</a></li>
+          <li><a href="#process" data-i18n="nav.process">Как это работает</a></li>
+          <li><a href="#faq" data-i18n="nav.faq">Вопросы</a></li>
+          <li><a class="nav-link-accent" href="#contact" data-i18n="nav.contact">Записаться</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-label="Switch language to English"
+          aria-pressed="false"
+        >
+          <span class="lang-item is-active" data-lang-label="ru">RU</span>
+          <span class="lang-slash" aria-hidden="true">/</span>
+          <span class="lang-item" data-lang-label="en">EN</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- EDITORIAL HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="hero-top">
+          <p class="kicker" data-i18n="hero.kicker">IITU · Алматы — США</p>
+          <h1 id="hero-title" class="hero-title" data-i18n="hero.title">
+            Английский язык и <em>языковые программы в США</em>
+          </h1>
+        </div>
+
+        <div class="hero-rule" aria-hidden="true"></div>
+
+        <div class="hero-body">
+          <div class="hero-aside">
+            <p class="hero-lead" data-i18n="hero.lead">
+              Преподаватель МУИТ Сауле А. Батаева помогает студентам и старшеклассникам выучить живой американский английский, сдать TOEFL / IELTS и поехать на языковые программы в США.
+            </p>
+
+            <div class="hero-cta-group">
+              <a class="btn-solid" href="#contact" data-i18n="hero.ctaPrimary">Оставить заявку</a>
+              <a class="btn-link" href="#programs" data-i18n="hero.ctaSecondary">Смотреть программы ↓</a>
+            </div>
+
+            <dl class="hero-facts">
+              <div>
+                <dt data-i18n="facts.f1.dt">Университет</dt>
+                <dd data-i18n="facts.f1.dd">МУИТ (IITU), Алматы</dd>
+              </div>
+              <div>
+                <dt data-i18n="facts.f2.dt">Формат</dt>
+                <dd data-i18n="facts.f2.dd">Очно, онлайн и поездки в США</dd>
+              </div>
+              <div>
+                <dt data-i18n="facts.f3.dt">Связь</dt>
+                <dd><a href="https://wa.me/77472224538" target="_blank" rel="noopener noreferrer">+7 747 222 45 38</a></dd>
+              </div>
+            </dl>
+          </div>
+
+          <figure class="hero-figure">
+            <img
+              src="./assets/hero-campus.jpg"
+              alt="Кампус американского университета в тёплом дневном свете"
+              width="1200"
+              height="900"
+              fetchpriority="high"
+            >
+            <figcaption data-i18n="hero.caption">
+              Языковые школы, летние программы и академическая подготовка к США
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container editorial-split">
+        <div class="split-sticky reveal-on-scroll">
+          <p class="kicker" data-i18n="about.kicker">О преподавателе</p>
+          <h2 id="about-title" class="section-title" data-i18n="about.title">
+            Сауле А. Батаева
+          </h2>
+          <p class="muted-note" data-i18n="about.sub">
+            Преподаватель МУИТ (IITU) · Куратор языковых программ в США
+          </p>
+        </div>
+
+        <div class="split-main reveal-on-scroll">
+          <p class="editorial-lead" data-i18n="about.lead">
+            Занятия строятся вокруг реальной языковой среды США — без зубрёжки ради оценок. Главная задача: чтобы студент спокойно говорил, писал академические работы и чувствовал себя уверенно на американском кампусе.
+          </p>
+
+          <div class="editorial-columns">
+            <p data-i18n="about.p1">
+              Работа в Международном университете информационных технологий (МУИТ) даёт точное понимание того, с какими сложностями сталкиваются казахстанские студенты: языковой барьер при живом общении, академическое письмо и страх перед экзаменами.
+            </p>
+            <p data-i18n="about.p2">
+              Помимо подготовки в Алматы и онлайн, Сауле сопровождает поездки на языковые программы в США — от выбора подходящей школы и предварительной адаптации до подготовки к интервью.
+            </p>
+          </div>
+
+          <figure class="editorial-photo">
+            <img
+              src="./assets/program-seminar.jpg"
+              alt="Студенты на камерном семинаре по английскому языку в светлой библиотеке"
+              width="1200"
+              height="900"
+              loading="lazy"
+            >
+            <figcaption data-i18n="about.photoCaption">
+              Семинарский формат: живые дискуссии, разбор американских текстов и практика речи
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROGRAMS LEDGER -->
+    <section class="section section-tinted" id="programs" aria-labelledby="programs-title">
+      <div class="container">
+        <div class="section-head reveal-on-scroll">
+          <p class="kicker" data-i18n="programs.kicker">Направления</p>
+          <h2 id="programs-title" class="section-title" data-i18n="programs.title">
+            Программы и подготовка
+          </h2>
+        </div>
+
+        <div class="ledger" role="list">
+          <article class="ledger-row reveal-on-scroll" role="listitem">
+            <span class="ledger-num" aria-hidden="true">01</span>
+            <div class="ledger-title-col">
+              <h3 data-i18n="programs.p1.title">Языковые программы в США</h3>
+              <span class="ledger-meta" data-i18n="programs.p1.meta">Летние и семестровые курсы · Погружение</span>
+            </div>
+            <div class="ledger-desc-col">
+              <p data-i18n="programs.p1.desc">
+                Подбор языковой школы в США, подготовка к поездке в Алматы, помощь с документами и тренировка интервью. Погружение в среду, сертификат по окончании.
+              </p>
+            </div>
+            <div class="ledger-action-col">
+              <a class="ledger-link" href="#contact" data-select-program="usa-immersion" data-i18n="programs.select">
+                Выбрать <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="ledger-row reveal-on-scroll" role="listitem">
+            <span class="ledger-num" aria-hidden="true">02</span>
+            <div class="ledger-title-col">
+              <h3 data-i18n="programs.p2.title">TOEFL, IELTS и Academic English</h3>
+              <span class="ledger-meta" data-i18n="programs.p2.meta">Экзамены и академическое письмо</span>
+            </div>
+            <div class="ledger-desc-col">
+              <p data-i18n="programs.p2.desc">
+                Системная подготовка ко всем четырём секциям экзаменов для поступления в вузы США и программы обмена. Пробные тесты и разбор эссе по американским стандартам.
+              </p>
+            </div>
+            <div class="ledger-action-col">
+              <a class="ledger-link" href="#contact" data-select-program="exams" data-i18n="programs.select">
+                Выбрать <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="ledger-row reveal-on-scroll" role="listitem">
+            <span class="ledger-num" aria-hidden="true">03</span>
+            <div class="ledger-title-col">
+              <h3 data-i18n="programs.p3.title">American English &amp; Speaking Club</h3>
+              <span class="ledger-meta" data-i18n="programs.p3.meta">Разговорная практика · Мини-группы</span>
+            </div>
+            <div class="ledger-desc-col">
+              <p data-i18n="programs.p3.desc">
+                Снятие языкового барьера, живое американское произношение, идиомы, дебаты и уверенные выступления. Максимум разговорной практики на каждом занятии.
+              </p>
+            </div>
+            <div class="ledger-action-col">
+              <a class="ledger-link" href="#contact" data-select-program="speaking" data-i18n="programs.select">
+                Выбрать <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="ledger-row reveal-on-scroll" role="listitem">
+            <span class="ledger-num" aria-hidden="true">04</span>
+            <div class="ledger-title-col">
+              <h3 data-i18n="programs.p4.title">Менторинг по учёбе и обмену в США</h3>
+              <span class="ledger-meta" data-i18n="programs.p4.meta">Индивидуальное сопровождение</span>
+            </div>
+            <div class="ledger-desc-col">
+              <p data-i18n="programs.p4.desc">
+                Для студентов МУИТ и старшеклассников: выбор программ академической мобильности, редактура Statement of Purpose и CV, репетиция собеседований.
+              </p>
+            </div>
+            <div class="ledger-action-col">
+              <a class="ledger-link" href="#contact" data-select-program="mentoring" data-i18n="programs.select">
+                Выбрать <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS (DARK EDITORIAL BAND) -->
+    <section class="section section-ink" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <div class="section-head reveal-on-scroll">
+          <p class="kicker kicker-light" data-i18n="process.kicker">Этапы</p>
+          <h2 id="process-title" class="section-title title-light" data-i18n="process.title">
+            Как выстраивается работа
+          </h2>
+        </div>
+
+        <ol class="process-grid">
+          <li class="process-step reveal-on-scroll">
+            <span class="roman" aria-hidden="true">I</span>
+            <h3 data-i18n="process.s1.title">Короткая диагностика</h3>
+            <p data-i18n="process.s1.desc">
+              Знакомимся, оцениваем текущий уровень языка и фиксируем конкретную цель и сроки.
+            </p>
+          </li>
+          <li class="process-step reveal-on-scroll">
+            <span class="roman" aria-hidden="true">II</span>
+            <h3 data-i18n="process.s2.title">Выбор маршрута</h3>
+            <p data-i18n="process.s2.desc">
+              Подбираем подходящую языковую программу в США или курс подготовки под ваш график учёбы.
+            </p>
+          </li>
+          <li class="process-step reveal-on-scroll">
+            <span class="roman" aria-hidden="true">III</span>
+            <h3 data-i18n="process.s3.title">Регулярная практика</h3>
+            <p data-i18n="process.s3.desc">
+              Занятия очно в Алматы или онлайн: речь, академическое письмо, эссе и пробные тесты.
+            </p>
+          </li>
+          <li class="process-step reveal-on-scroll">
+            <span class="roman" aria-hidden="true">IV</span>
+            <h3 data-i18n="process.s4.title">Поездка и результат</h3>
+            <p data-i18n="process.s4.desc">
+              Подготовка к интервью, зачисление на программу в США и поддержка на этапе адаптации.
+            </p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-title">
+      <div class="container editorial-split">
+        <div class="split-sticky reveal-on-scroll">
+          <p class="kicker" data-i18n="faq.kicker">Вопросы</p>
+          <h2 id="faq-title" class="section-title" data-i18n="faq.title">Частые вопросы</h2>
+        </div>
+
+        <div class="faq-list reveal-on-scroll">
+          <details class="faq-item" open>
+            <summary data-i18n="faq.q1.q">С каким уровнем английского можно прийти?</summary>
+            <p data-i18n="faq.q1.a">
+              От Elementary (A2) до Advanced (C1). На вводной встрече определим ваш текущий уровень и подберём реалистичный план.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q2.q">Удобно ли совмещать с парами в МУИТ или школой?</summary>
+            <p data-i18n="faq.q2.a">
+              Да, время занятий подбирается под расписание учёбы. Поездки в США обычно планируются на летние или зимние каникулы, либо на семестр обмена.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q3.q">Могут ли записаться студенты не из МУИТ?</summary>
+            <p data-i18n="faq.q3.a">
+              Да, программы открыты для студентов любых вузов, старшеклассников и тех, кто готовится к учёбе или стажировке в США.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq.q4.q">Что происходит после отправки заявки?</summary>
+            <p data-i18n="faq.q4.a">
+              Заявка сразу открывается в WhatsApp с заполненным текстом — вам останется нажать «Отправить», после чего мы договоримся о времени консультации.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & WHATSAPP APPLICATION -->
+    <section class="section section-tinted" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-split">
+        <div class="contact-aside reveal-on-scroll">
+          <p class="kicker" data-i18n="contact.kicker">Запись</p>
+          <h2 id="contact-title" class="section-title" data-i18n="contact.title">
+            Обсудить обучение и программы в США
+          </h2>
+          <p class="contact-intro" data-i18n="contact.lead">
+            Заполните короткую анкету — кнопка ниже сформирует сообщение и переведёт вас прямо в WhatsApp Сауле А. Батаевой.
+          </p>
+
+          <dl class="contact-meta">
+            <div>
+              <dt>WhatsApp</dt>
+              <dd>
+                <a class="contact-phone" href="https://wa.me/77472224538" target="_blank" rel="noopener noreferrer">
+                  +7 747 222 45 38
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt data-i18n="contact.locLabel">Локация</dt>
+              <dd data-i18n="contact.locValue">Алматы (МУИТ / IITU) и онлайн</dd>
+            </div>
+            <div>
+              <dt data-i18n="contact.langLabel">Языки</dt>
+              <dd data-i18n="contact.langValue">Русский · English · Қазақша</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form id="consultation-form" class="editorial-form reveal-on-scroll" action="#contact" method="POST" aria-labelledby="contact-title" novalidate>
+          <div class="form-field">
+            <label for="full-name">
+              <span data-i18n="form.nameLabel">Имя и фамилия</span>
+              <span class="req" aria-hidden="true">*</span>
+            </label>
+            <input
+              type="text"
+              id="full-name"
+              name="full_name"
+              autocomplete="name"
+              enterkeyhint="next"
+              required
+              minlength="2"
+              maxlength="100"
+              data-error="full-name-error"
+            >
+            <div id="full-name-error" class="error-msg">
+              <span role="img" aria-label="Ошибка">✕</span>
+              <span data-i18n="form.nameError">Введите ваше имя (минимум 2 символа).</span>
+            </div>
+          </div>
+
+          <div class="form-row-two">
+            <div class="form-field">
+              <label for="phone">
+                <span data-i18n="form.phoneLabel">Телефон / WhatsApp</span>
+                <span class="req" aria-hidden="true">*</span>
+              </label>
+              <span id="phone-hint" class="field-hint" data-i18n="form.phoneHint">Например: +7 701 000 00 00</span>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                autocomplete="tel"
+                inputmode="tel"
+                enterkeyhint="next"
+                required
+                minlength="7"
+                maxlength="30"
+                aria-describedby="phone-hint"
+                data-error="phone-error"
+              >
+              <div id="phone-error" class="error-msg">
+                <span role="img" aria-label="Ошибка">✕</span>
+                <span data-i18n="form.phoneError">Укажите номер телефона для связи.</span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="email">
+                <span data-i18n="form.emailLabel">Email (необязательно)</span>
+              </label>
+              <span id="email-hint" class="field-hint" data-i18n="form.emailHint">Формат: name@example.com</span>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                enterkeyhint="next"
+                aria-describedby="email-hint"
+                data-error="email-error"
+              >
+              <div id="email-error" class="error-msg">
+                <span role="img" aria-label="Ошибка">✕</span>
+                <span data-i18n="form.emailError">Проверьте формат email (name@example.com).</span>
+              </div>
+            </div>
+          </div>
+
+          <fieldset class="form-fieldset">
+            <legend data-i18n="form.programLegend">Направление</legend>
+            <div class="choice-grid">
+              <label class="choice-item">
+                <input type="radio" name="program" value="usa-immersion" checked>
+                <span data-i18n="form.prog1">Языковые программы в США</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="program" value="exams">
+                <span data-i18n="form.prog2">TOEFL / IELTS / Academic English</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="program" value="speaking">
+                <span data-i18n="form.prog3">American English &amp; Speaking Club</span>
+              </label>
+              <label class="choice-item">
+                <input type="radio" name="program" value="mentoring">
+                <span data-i18n="form.prog4">Менторинг по учёбе и обмену в США</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="form-field">
+            <label for="message" data-i18n="form.msgLabel">Уровень английского и цель (по желанию)</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="3"
+              maxlength="1000"
+              enterkeyhint="done"
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn-whatsapp" id="submit-btn">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true">
+              <path d="M20.52 3.48A11.86 11.86 0 0 0 12.05 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.59 5.95L0 24l6.33-1.66a11.85 11.85 0 0 0 5.71 1.46h.01c6.55 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.43-8.42ZM12.05 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.46 4.44-9.9 9.91-9.9 2.65 0 5.13 1.03 7 2.9a9.84 9.84 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9Zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.64.07-.3-.15-1.26-.46-2.39-1.48-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.67-1.61-.92-2.21-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.08-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35Z"/>
+            </svg>
+            <span data-i18n="form.submit">Отправить заявку в WhatsApp</span>
+          </button>
+
+          <div id="form-status" class="form-status" role="status" aria-live="polite" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="footer-name">Saule A. Batayeva</p>
+        <p class="footer-meta" data-i18n="footer.meta">МУИТ (IITU) · Алматы · Программы в США</p>
+      </div>
+      <div class="footer-right">
+        <a href="https://wa.me/77472224538" target="_blank" rel="noopener noreferrer">+7 747 222 45 38</a>
+        <span aria-hidden="true">·</span>
+        <span>© <span id="year">2026</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
