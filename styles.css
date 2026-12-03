@@ -452,26 +452,27 @@ a {
 @media (min-width: 60rem) {
   .hero > .container {
     grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-    grid-template-rows: auto auto;
+    /* spare height from the tall visual goes to the outer rows,
+       so the text block stays one centered group */
+    grid-template-rows: 1fr auto auto 1fr;
     column-gap: clamp(2rem, 4vw, 4rem);
-    row-gap: 2rem;
+    row-gap: 0;
   }
 
   .hero-top {
     grid-column: 1;
-    grid-row: 1;
-    align-self: end;
+    grid-row: 2;
+    margin-block-end: 2rem;
   }
 
   .hero-aside {
     grid-column: 1;
-    grid-row: 2;
-    align-self: start;
+    grid-row: 3;
   }
 
   .hero-visual {
     grid-column: 2;
-    grid-row: 1 / span 2;
+    grid-row: 1 / -1;
     align-self: center;
   }
 }
