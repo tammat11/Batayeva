@@ -31,7 +31,7 @@ const translations = {
     "hero.caption": "Языковые школы, летние программы и академическая подготовка к США",
     "about.kicker": "О преподавателе",
     "about.title": "Сауле А. Батаева",
-    "about.sub": "Преподаватель МУИТ (IITU) · Куратор языковых программ в США",
+    "about.sub": "Преподаватель МУИТ (IITU), Алматы",
     "about.lead":
       "Занятия строятся вокруг реальной языковой среды США — без зубрёжки ради оценок. Главная задача: чтобы студент спокойно говорил, писал академические работы и чувствовал себя уверенно на американском кампусе.",
     "about.p1":
@@ -45,7 +45,7 @@ const translations = {
     "programs.p1.title": "Языковые программы в США",
     "programs.p1.meta": "Летние и семестровые курсы · Погружение",
     "programs.p1.desc":
-      "Подбор языковой школы в США, подготовка к поездке в Алматы, помощь с документами и тренировка интервью. Погружение в среду, сертификат по окончании.",
+      "Подбор языковой школы в США, подготовка к поездке в Алматы, помощь с документами и тренировка интервью.",
     "programs.p2.title": "TOEFL, IELTS и Academic English",
     "programs.p2.meta": "Экзамены и академическое письмо",
     "programs.p2.desc":
@@ -53,7 +53,7 @@ const translations = {
     "programs.p3.title": "American English & Speaking Club",
     "programs.p3.meta": "Разговорная практика · Мини-группы",
     "programs.p3.desc":
-      "Снятие языкового барьера, живое американское произношение, идиомы, дебаты и уверенные выступления. Максимум разговорной практики на каждом занятии.",
+      "Снятие языкового барьера, живое американское произношение, идиомы, дебаты и уверенные выступления.",
     "programs.p4.title": "Менторинг по учёбе и обмену в США",
     "programs.p4.meta": "Индивидуальное сопровождение",
     "programs.p4.desc":
@@ -130,7 +130,7 @@ const translations = {
     "hero.caption": "Language schools, summer campus courses, and U.S. academic preparation",
     "about.kicker": "Instructor",
     "about.title": "Saule A. Batayeva",
-    "about.sub": "IITU Faculty Lecturer · U.S. Language Program Mentor",
+    "about.sub": "IITU lecturer, Almaty",
     "about.lead":
       "Lessons focus on real American academic and spoken English — not rote memorization. The goal is simple: speak clearly, write strong essays, and feel at home on a U.S. campus.",
     "about.p1":
@@ -144,7 +144,7 @@ const translations = {
     "programs.p1.title": "Language Programs in the USA",
     "programs.p1.meta": "Summer & semester courses · Immersion",
     "programs.p1.desc":
-      "Selecting an accredited U.S. language school, pre-departure prep in Almaty, document guidance, and interview practice. Full immersion with completion certificate.",
+      "Selecting an accredited U.S. language school, pre-departure prep in Almaty, document guidance, and interview practice.",
     "programs.p2.title": "TOEFL, IELTS & Academic English",
     "programs.p2.meta": "Exams & academic writing",
     "programs.p2.desc":
@@ -152,7 +152,7 @@ const translations = {
     "programs.p3.title": "American English & Speaking Club",
     "programs.p3.meta": "Spoken fluency · Small cohorts",
     "programs.p3.desc":
-      "Breaking the speaking barrier through natural American pronunciation, idioms, debates, and presentations. Maximum speaking time every session.",
+      "Breaking the speaking barrier through natural American pronunciation, idioms, debates, and presentations.",
     "programs.p4.title": "U.S. Study & Exchange Mentoring",
     "programs.p4.meta": "1-on-1 advising",
     "programs.p4.desc":
@@ -596,3 +596,40 @@ const yearEl = document.getElementById("year");
 if (yearEl) yearEl.textContent = String(new Date().getFullYear());
 
 syncNavbarLayout(true);
+
+/* ---------- Motion: process route lights up, hero route follows pointer ---------- */
+const motionOk = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+const processGrid = document.querySelector(".process-grid");
+if (processGrid && "IntersectionObserver" in window) {
+  if (motionOk) processGrid.classList.add("is-armed");
+  const processObserver = new IntersectionObserver(
+    (entries, observer) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          processGrid.classList.add("is-lit");
+          observer.disconnect();
+        }
+      }
+    },
+    { threshold: 0.35 }
+  );
+  processObserver.observe(processGrid);
+}
+
+const heroSection = document.querySelector(".hero");
+const heroRoute = document.querySelector(".hero-visual");
+if (heroSection && heroRoute && motionOk) {
+  let raf = 0;
+  heroSection.addEventListener("pointermove", (event) => {
+    if (raf) return;
+    raf = requestAnimationFrame(() => {
+      raf = 0;
+      const rect = heroSection.getBoundingClientRect();
+      const x = (event.clientX - rect.left) / rect.width - 0.5;
+      const y = (event.clientY - rect.top) / rect.height - 0.5;
+      heroRoute.style.setProperty("--px", `${(x * 24).toFixed(1)}px`);
+      heroRoute.style.setProperty("--py", `${(y * 16).toFixed(1)}px`);
+    });
+  });
+}

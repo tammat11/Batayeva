@@ -7,7 +7,7 @@
   <meta name="description" content="Сауле А. Батаева, преподаватель МУИТ (IITU). Языковые программы в США, академический и разговорный американский английский, подготовка к TOEFL и IELTS.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
@@ -36,9 +36,9 @@
         </button>
 
         <ul id="site-menu" class="site-menu" popover="auto">
-          <li><a href="#about" data-i18n="nav.about">О преподавателе</a></li>
           <li><a href="#programs" data-i18n="nav.programs">Программы</a></li>
           <li><a href="#process" data-i18n="nav.process">Как это работает</a></li>
+          <li><a href="#about" data-i18n="nav.about">О преподавателе</a></li>
           <li><a href="#faq" data-i18n="nav.faq">Вопросы</a></li>
           <li><a class="nav-link-accent" href="#contact" data-i18n="nav.contact">Записаться</a></li>
         </ul>
@@ -62,7 +62,7 @@
 
   <main id="main-content">
     <!-- EDITORIAL HERO -->
-    <section class="hero" aria-labelledby="hero-title">
+    <section class="hero" aria-labelledby="hero-title" >
       <div class="container">
         <div class="hero-top">
           <p class="kicker" data-i18n="hero.kicker">IITU · Алматы — США</p>
@@ -100,64 +100,40 @@
             </dl>
           </div>
 
-          <figure class="hero-figure">
-            <img
-              src="./assets/hero-campus.jpg"
-              alt="Кампус американского университета в тёплом дневном свете"
-              width="1200"
-              height="900"
-              fetchpriority="high"
-            >
-            <figcaption data-i18n="hero.caption">
-              Языковые школы, летние программы и академическая подготовка к США
-            </figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
+          <div class="hero-visual" aria-hidden="true">
+            <article class="lex">
+              <header class="lex-head">
+                <span>Word of the lesson</span>
+                <span class="lex-level">B2</span>
+              </header>
+              <p class="lex-word">fluent</p>
+              <p class="lex-ipa"><span>/ˈfluː.ənt/</span><span class="lex-pos">adjective</span></p>
+              <p class="lex-def">able to speak a language easily, well and quickly</p>
+              <p class="lex-ex">“After a semester of Speaking Club, I felt <mark>fluent</mark> enough to give my first presentation in English.”</p>
+            </article>
 
-    <!-- ABOUT -->
-    <section class="section" id="about" aria-labelledby="about-title">
-      <div class="container editorial-split">
-        <div class="split-sticky reveal-on-scroll">
-          <p class="kicker" data-i18n="about.kicker">О преподавателе</p>
-          <h2 id="about-title" class="section-title" data-i18n="about.title">
-            Сауле А. Батаева
-          </h2>
-          <p class="muted-note" data-i18n="about.sub">
-            Преподаватель МУИТ (IITU) · Куратор языковых программ в США
-          </p>
-        </div>
-
-        <div class="split-main reveal-on-scroll">
-          <p class="editorial-lead" data-i18n="about.lead">
-            Занятия строятся вокруг реальной языковой среды США — без зубрёжки ради оценок. Главная задача: чтобы студент спокойно говорил, писал академические работы и чувствовал себя уверенно на американском кампусе.
-          </p>
-
-          <div class="editorial-columns">
-            <p data-i18n="about.p1">
-              Работа в Международном университете информационных технологий (МУИТ) даёт точное понимание того, с какими сложностями сталкиваются казахстанские студенты: языковой барьер при живом общении, академическое письмо и страх перед экзаменами.
-            </p>
-            <p data-i18n="about.p2">
-              Помимо подготовки в Алматы и онлайн, Сауле сопровождает поездки на языковые программы в США — от выбора подходящей школы и предварительной адаптации до подготовки к интервью.
-            </p>
+            <div class="chat">
+              <p class="bubble bubble-q">So, why do you want to study in the U.S.?</p>
+              <p class="bubble bubble-a">I want to grow as an engineer — and speak English every day.</p>
+              <p class="bubble bubble-q bubble-short">Great answer. Let’s polish it for the interview</p>
+              <p class="typing"><span></span><span></span><span></span></p>
+            </div>
           </div>
-
-          <figure class="editorial-photo">
-            <img
-              src="./assets/program-seminar.jpg"
-              alt="Студенты на камерном семинаре по английскому языку в светлой библиотеке"
-              width="1200"
-              height="900"
-              loading="lazy"
-            >
-            <figcaption data-i18n="about.photoCaption">
-              Семинарский формат: живые дискуссии, разбор американских текстов и практика речи
-            </figcaption>
-          </figure>
         </div>
       </div>
     </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <div class="marquee-group">
+          <span>TOEFL</span><span>IELTS</span><span>Academic English</span><span>American English</span><span>Speaking Club</span><span>Statement of Purpose</span><span>Study in the USA</span>
+        </div>
+        <div class="marquee-group">
+          <span>TOEFL</span><span>IELTS</span><span>Academic English</span><span>American English</span><span>Speaking Club</span><span>Statement of Purpose</span><span>Study in the USA</span>
+        </div>
+      </div>
+    </div>
 
     <!-- PROGRAMS LEDGER -->
     <section class="section section-tinted" id="programs" aria-labelledby="programs-title">
@@ -178,7 +154,7 @@
             </div>
             <div class="ledger-desc-col">
               <p data-i18n="programs.p1.desc">
-                Подбор языковой школы в США, подготовка к поездке в Алматы, помощь с документами и тренировка интервью. Погружение в среду, сертификат по окончании.
+                Подбор языковой школы в США, подготовка к поездке в Алматы, помощь с документами и тренировка интервью.
               </p>
             </div>
             <div class="ledger-action-col">
@@ -214,7 +190,7 @@
             </div>
             <div class="ledger-desc-col">
               <p data-i18n="programs.p3.desc">
-                Снятие языкового барьера, живое американское произношение, идиомы, дебаты и уверенные выступления. Максимум разговорной практики на каждом занятии.
+                Снятие языкового барьера, живое американское произношение, идиомы, дебаты и уверенные выступления.
               </p>
             </div>
             <div class="ledger-action-col">
@@ -257,34 +233,64 @@
 
         <ol class="process-grid">
           <li class="process-step reveal-on-scroll">
-            <span class="roman" aria-hidden="true">I</span>
+            <span class="stop" aria-hidden="true">1</span>
             <h3 data-i18n="process.s1.title">Короткая диагностика</h3>
             <p data-i18n="process.s1.desc">
               Знакомимся, оцениваем текущий уровень языка и фиксируем конкретную цель и сроки.
             </p>
           </li>
           <li class="process-step reveal-on-scroll">
-            <span class="roman" aria-hidden="true">II</span>
+            <span class="stop" aria-hidden="true">2</span>
             <h3 data-i18n="process.s2.title">Выбор маршрута</h3>
             <p data-i18n="process.s2.desc">
               Подбираем подходящую языковую программу в США или курс подготовки под ваш график учёбы.
             </p>
           </li>
           <li class="process-step reveal-on-scroll">
-            <span class="roman" aria-hidden="true">III</span>
+            <span class="stop" aria-hidden="true">3</span>
             <h3 data-i18n="process.s3.title">Регулярная практика</h3>
             <p data-i18n="process.s3.desc">
               Занятия очно в Алматы или онлайн: речь, академическое письмо, эссе и пробные тесты.
             </p>
           </li>
           <li class="process-step reveal-on-scroll">
-            <span class="roman" aria-hidden="true">IV</span>
+            <span class="stop" aria-hidden="true">4</span>
             <h3 data-i18n="process.s4.title">Поездка и результат</h3>
             <p data-i18n="process.s4.desc">
               Подготовка к интервью, зачисление на программу в США и поддержка на этапе адаптации.
             </p>
           </li>
         </ol>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="container editorial-split">
+        <div class="split-sticky reveal-on-scroll">
+          <p class="kicker" data-i18n="about.kicker">О преподавателе</p>
+          <h2 id="about-title" class="section-title" data-i18n="about.title">
+            Сауле А. Батаева
+          </h2>
+          <p class="muted-note" data-i18n="about.sub">
+            Преподаватель МУИТ (IITU), Алматы
+          </p>
+        </div>
+
+        <div class="split-main reveal-on-scroll">
+          <p class="editorial-lead" data-i18n="about.lead">
+            Занятия строятся вокруг реальной языковой среды США — без зубрёжки ради оценок. Главная задача: чтобы студент спокойно говорил, писал академические работы и чувствовал себя уверенно на американском кампусе.
+          </p>
+
+          <div class="editorial-columns">
+            <p data-i18n="about.p1">
+              Работа в Международном университете информационных технологий (МУИТ) даёт точное понимание того, с какими сложностями сталкиваются казахстанские студенты: языковой барьер при живом общении, академическое письмо и страх перед экзаменами.
+            </p>
+            <p data-i18n="about.p2">
+              Помимо подготовки в Алматы и онлайн, Сауле сопровождает поездки на языковые программы в США — от выбора подходящей школы и предварительной адаптации до подготовки к интервью.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
 
